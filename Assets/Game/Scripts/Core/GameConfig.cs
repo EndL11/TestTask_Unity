@@ -14,5 +14,8 @@ public class GameConfig : ScriptableObject {
   [Header("Network")]
   public int MAX_PLAYERS = 2;
   public int GAME_SCENE_INDEX = 1;
+
+    [Header("Timer")]
+    public int TURN_DURATION = 30;
 }
 
